@@ -1,0 +1,18 @@
+.sitebar{position:relative;z-index:10;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:22px 5%;gap:15px;background:#061522;font:15px system-ui}
+.sitebar a{color:white}
+.sitebar nav{display:flex;flex-wrap:wrap;gap:18px}
+.sitebar .brand{font-size:21px;font-weight:800;letter-spacing:-1px}
+.sitebar .brand:before{content:'◢◢';color:#ffb758;margin-right:10px}
+.sitebar a:hover{color:#ffb758}
+body{font-family:system-ui;color:#30495d}
+h1,h2,h3{font-family:system-ui;letter-spacing:-.035em}
+.page-header{margin-top:0;padding:75px 0;background-position:center}
+.footer{background:#061522}
+.footer h2,.footer a,.footer p{color:white}
+@media(max-width:560px){.sitebar nav{display:grid;grid-template-columns:repeat(3,1fr);width:100%;font-size:13px;gap:10px}.page-header h2{font-size:32px}}
+.sitebar + img {display:block;width:100%;height:clamp(180px,27vw,390px);object-fit:cover}
+.sitebar ~ img {max-width:100%}
+.sitebar + img + .container {padding-top:24px}
+.sitebar + img + .container a[href=""] {display:none}
+.footer nav {display:flex;flex-wrap:wrap;gap:24px;padding:32px 6%}
+.footer nav a:hover {color:#ffb758}
