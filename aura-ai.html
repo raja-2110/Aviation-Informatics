@@ -135,6 +135,49 @@
         <output></output>
       </details>
       <script src="vision.js"></script>
+      <section id="photo-lab">
+        <h2>Aircraft image lab</h2>
+        <small>SSD MobileNet v1 · Offline results</small>
+        <p>
+          Inspect saved detections from the aircraft library. Green boxes mark
+          the COCO airplane class at a model score of 0.50 or more. Scores
+          describe individual detections. This small collection cannot establish
+          accuracy or runway performance.
+        </p>
+        <div class="row">
+          <button id="previous">← Previous</button
+          ><strong id="position"></strong><button id="next">Next →</button>
+        </div>
+        <article>
+          <div id="frame" style="position: relative">
+            <img
+              id="sample"
+              alt=""
+              style="
+                display: block;
+                width: 100%;
+                height: auto;
+                max-height: none;
+              "
+            />
+          </div>
+          <div class="row">
+            <h3 id="caption"></h3>
+            <label
+              ><input
+                type="checkbox"
+                id="overlay"
+                checked
+                style="width: auto"
+              />
+              Show boxes</label
+            >
+          </div>
+          <output id="finding" aria-live="polite"></output>
+        </article>
+      </section>
+      <script src="photos.js"></script>
+      <script src="gallery.js"></script>
       <p>
         Blue marks the aircraft, which reaches the crossing at 10 s. Amber marks
         the vehicle. Adjust the timing error to see how incorrect estimates can
