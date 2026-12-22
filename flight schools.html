@@ -1,28 +1,25 @@
 <!DOCTYPE html>
+
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <title>Flight Schools | Aviation Informatics</title>
-        <meta content="width=device-width, initial-scale=1.0" name="viewport">
-        <meta content="Flight schools India, pilot training, DGCA approved, CPL, PPL, aviation academy" name="keywords">
-        <meta content="Discover top flight schools in India and worldwide. Compare DGCA-approved pilot training programs, fees, and career outcomes." name="description">
-
-        <!-- Favicon -->
-        <link href="img/channels4_profile.jpg" rel="icon">
-
-        <!-- Google Font -->
-        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
-        
-        <!-- CSS Libraries -->
-        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-        <link href="lib/animate/animate.min.css" rel="stylesheet">
-        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-        <link href="lib/flaticon/font/flaticon.css" rel="stylesheet">
-
-        <!-- Template Stylesheet -->
-        <link href="css/style.css" rel="stylesheet">
-        <style>
+<head>
+<meta charset="utf-8"/>
+<title>Flight Schools | Aviation Informatics</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Flight schools India, pilot training, DGCA approved, CPL, PPL, aviation academy" name="keywords"/>
+<meta content="Discover top flight schools in India and worldwide. Compare pilot training programs, fees, and career outcomes." name="description"/>
+<!-- Favicon -->
+<link href="img/channels4_profile.jpg" rel="icon"/>
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&amp;family=Nunito:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- CSS Libraries -->
+<link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet"/>
+<link href="lib/animate/animate.min.css" rel="stylesheet"/>
+<link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet"/>
+<link href="lib/flaticon/font/flaticon.css" rel="stylesheet"/>
+<!-- Template Stylesheet -->
+<link href="css/style.css" rel="stylesheet"/>
+<style>
             /* ===== FLIGHT SCHOOLS PAGE STYLES ===== */
             .fs-hero {
                 position: relative;
@@ -377,744 +374,615 @@
                 .school-card-footer { flex-direction: column; align-items: flex-start; }
             }
         </style>
-    </head>
+<link href="interior.css" rel="stylesheet"/></head>
+<body>
+<!-- Nav Bar -->
+<header class="sitebar">
+<a class="brand" href="index.html">Aviation Informatics</a>
+<nav>
+<a href="index.html#fleet">Aircraft</a><a href="flight schools.html">Flight schools</a><a href="jobs.html">Jobs</a><a href="course.html">Courses</a><a href="aura-ai.html">AURA-AI</a><a href="contact.html">Contact</a>
+</nav>
+</header>
+<!-- Hero Section -->
+<div class="fs-hero">
+<img alt="Flight School" loading="lazy" src="img/181118211616-banasthali-vidyapith-aviation-school-india-group.jpg"/>
+<div class="fs-hero-text">
+<h1>Find Your <span>Flight School</span></h1>
+<p>Explore flight training academies across India and premier institutions worldwide. Compare programs, fees, and start your pilot journey.</p>
+</div>
+</div>
+<!-- Live Stats Bar -->
+<div class="container py-4">Fees and course details are estimates. Confirm current approvals with <a href="https://www.dgca.gov.in/">DGCA India</a> and request a written school quote before enrolling.</div>
+<!-- Filter Panel -->
+<div class="filter-panel">
+<div class="container">
+<div class="row align-items-end">
+<div class="col-6 col-md-3 filter-group mb-2">
+<label>Search School</label>
+<input class="form-control" id="searchInput" placeholder="School name or city..." type="text"/>
+</div>
+<div class="col-6 col-md-2 filter-group mb-2">
+<label>License Type</label>
+<select class="custom-select" id="licenseFilter">
+<option value="">All Licenses</option>
+<option value="PPL">PPL</option>
+<option value="CPL">CPL</option>
+<option value="ATPL">ATPL</option>
+<option value="IR">IR Rating</option>
+<option value="CFI">CFI</option>
+</select>
+</div>
+<div class="col-6 col-md-2 filter-group mb-2">
+<label>State / Region</label>
+<select class="custom-select" id="stateFilter">
+<option value="">All States</option>
+<option value="Uttar Pradesh">Uttar Pradesh</option>
+<option value="Maharashtra">Maharashtra</option>
+<option value="Madhya Pradesh">Madhya Pradesh</option>
+<option value="Karnataka">Karnataka</option>
+<option value="Telangana">Telangana</option>
+<option value="Gujarat">Gujarat</option>
+<option value="Punjab">Punjab</option>
+<option value="Tamil Nadu">Tamil Nadu</option>
+<option value="Delhi">Delhi</option>
+<option value="Rajasthan">Rajasthan</option>
+</select>
+</div>
+<div class="col-6 col-md-2 filter-group mb-2">
+<label>Fee Range</label>
+<select class="custom-select" id="feeFilter">
+<option value="">Any Budget</option>
+<option value="low">Under ₹50L</option>
+<option value="mid">₹50L – ₹80L</option>
+<option value="high">Above ₹80L</option>
+</select>
+</div>
+<div class="col-12 col-md-3 filter-group mb-2 d-flex gap-2">
+<button class="filter-btn mr-2" onclick="applyFilters()"><i class="fas fa-search mr-1"></i> Search</button>
+<button class="reset-btn" onclick="resetFilters()"><i class="fas fa-redo mr-1"></i> Reset</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Indian Schools Section -->
+<div class="schools-section">
+<div class="container">
+<div class="section-header">
+<p>Training directory</p>
+<h2>Flight Schools in India</h2>
+</div>
+<div class="results-meta" id="resultsMeta">Showing <span id="schoolCount">10</span> flight schools</div>
+<div class="row" id="schoolsContainer">
+<!-- IGRUA -->
+<div class="col-lg-6" data-fee="mid" data-licenses="PPL,CPL,IR" data-state="Uttar Pradesh" id="card-igrua">
+<div class="school-card">
+<div class="school-card-header">
+<div>
+<div class="school-rank mb-1">#1 Ranked India</div>
+<h5 class="school-name">Indira Gandhi Rashtriya Uran Akademi (IGRUA)</h5>
+</div>
 
-    <body>
-        <!-- Nav Bar -->
-        <div class="navbar navbar-expand-lg bg-light navbar-light">
-            <div class="container-fluid">
-                <a href="index.html" class="navbar-brand">Aviation <span>Informatics</span></a>
-                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
-                    <div class="navbar-nav ml-auto">
-                        <a href="index.html" class="nav-item nav-link">Home</a>
-                        <a href="about.html" class="nav-item nav-link">About</a>
-                        <a href="flight schools.html" class="nav-item nav-link active">Flight Schools</a>
-                        <a href="team.html" class="nav-item nav-link">Team</a>
-                        <a href="course.html" class="nav-item nav-link">Courses</a>
-                        <a href="jobs.html" class="nav-item nav-link">Jobs</a>
-                        <div class="nav-item dropdown">
-                            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Pages</a>
-                            <div class="dropdown-menu">
-                                <a href="https://www.flightradar24.com/" class="dropdown-item">Flight Radar</a>
-                                <a href="https://www.dgca.gov.in/digigov-portal/" class="dropdown-item">DGCA</a>
-                            </div>
-                        </div>
-                        <a href="contact.html" class="nav-item nav-link">Contact</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+</div>
+<div class="school-card-body">
+<p class="school-location"><i class="fas fa-map-marker-alt"></i> Fursatganj, Uttar Pradesh  |  <i class="fas fa-graduation-cap"></i> Est. 1985</p>
+<div class="school-licenses">
+<span class="license-tag">SPL</span>
+<span class="license-tag">PPL</span>
+<span class="license-tag">CPL</span>
+<span class="license-tag">IR Rating</span>
+<span class="license-tag">Multi-Engine</span>
+</div>
+<div class="school-info-grid">
+<div class="info-item">
+<span class="info-item-label">Fleet Size</span>
+<span class="info-item-value">20+ aircraft</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Training Aircraft</span>
+<span class="info-item-value">Cessna 172, DA-40</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">CPL Duration</span>
+<span class="info-item-value">2.5 – 3 Years</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Placement Rate</span>
+<span class="info-item-value">~85%</span>
+</div>
+</div>
+<p class="school-desc">India's premier government-run pilot training academy under the Ministry of Civil Aviation. Known for high safety standards, modern simulators and its ties to major Indian airlines including Air India and IndiGo.</p>
+</div>
+<div class="school-card-footer">
+<div class="school-fee">CPL Fee: <strong>₹55–65 Lakhs</strong></div>
+<div>
+<a class="btn-school-outline mr-2" href="https://igrua.gov.in" target="_blank">Website</a>
+<a class="btn-school" href="contact.html">Enquire Now</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Chimes Aviation Academy -->
+<div class="col-lg-6" data-fee="mid" data-licenses="PPL,CPL,IR,Multi-Engine" data-state="Gujarat" id="card-chimes">
+<div class="school-card">
+<div class="school-card-header">
+<div>
+<div class="school-rank mb-1">Top Rated</div>
+<h5 class="school-name">Chimes Aviation Academy (CAA)</h5>
+</div>
 
-        <!-- Hero Section -->
-        <div class="fs-hero">
-            <img src="img/181118211616-banasthali-vidyapith-aviation-school-india-group.jpg" alt="Flight School">
-            <div class="fs-hero-text">
-                <h1>Find Your <span>Flight School</span></h1>
-                <p>Explore DGCA-approved flight training academies across India and premier institutions worldwide. Compare programs, fees, and start your pilot journey.</p>
-            </div>
-        </div>
+</div>
+<div class="school-card-body">
+<p class="school-location"><i class="fas fa-map-marker-alt"></i> Ahmedabad / Vadodara, Gujarat</p>
+<div class="school-licenses">
+<span class="license-tag">PPL</span>
+<span class="license-tag">CPL</span>
+<span class="license-tag">IR Rating</span>
+<span class="license-tag">Multi-Engine</span>
+<span class="license-tag">CFI</span>
+</div>
+<div class="school-info-grid">
+<div class="info-item">
+<span class="info-item-label">Fleet Size</span>
+<span class="info-item-value">25+ aircraft</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Training Aircraft</span>
+<span class="info-item-value">Cessna 152/172, PA-28</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">CPL Duration</span>
+<span class="info-item-value">2 – 3 Years</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Simulators</span>
+<span class="info-item-value">Full-motion (FNPT II)</span>
+</div>
+</div>
+<p class="school-desc">One of India's most reputed private flight academies with ISO certification and tie-ups with international airlines. Offers integrated CPL programs with ground school, simulator and flight training under one roof.</p>
+</div>
+<div class="school-card-footer">
+<div class="school-fee">CPL Fee: <strong>₹60–75 Lakhs</strong></div>
+<div>
+<a class="btn-school-outline mr-2" href="https://www.chimesaviation.com" target="_blank">Website</a>
+<a class="btn-school" href="contact.html">Enquire Now</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Madhya Pradesh Flying Club -->
+<div class="col-lg-6" data-fee="low" data-licenses="PPL,CPL" data-state="Madhya Pradesh" id="card-mpfc">
+<div class="school-card">
+<div class="school-card-header">
+<div>
+<div class="school-rank mb-1">Est. 1951</div>
+<h5 class="school-name">Madhya Pradesh Flying Club (MPFC)</h5>
+</div>
 
-        <!-- Live Stats Bar -->
-        <div class="stats-bar">
-            <div class="container">
-                <div class="row text-center">
-                    <div class="col-6 col-md-3 stat-item">
-                        <div class="stat-num" id="statSchools">0</div>
-                        <div class="stat-label">DGCA Approved Schools</div>
-                    </div>
-                    <div class="col-6 col-md-3 stat-item">
-                        <div class="stat-num" id="statPilots">0</div>
-                        <div class="stat-label">Licensed Pilots in India</div>
-                    </div>
-                    <div class="col-6 col-md-3 stat-item">
-                        <div class="stat-num" id="statHours">0</div>
-                        <div class="stat-label">Min Hours for CPL</div>
-                    </div>
-                    <div class="col-6 col-md-3 stat-item">
-                        <div class="stat-num" id="statAvgFee">0</div>
-                        <div class="stat-label">Avg CPL Fee (Lakh ₹)</div>
-                    </div>
-                </div>
-            </div>
-        </div>
+</div>
+<div class="school-card-body">
+<p class="school-location"><i class="fas fa-map-marker-alt"></i> Indore / Bhopal, Madhya Pradesh</p>
+<div class="school-licenses">
+<span class="license-tag">SPL</span>
+<span class="license-tag">PPL</span>
+<span class="license-tag">CPL</span>
+<span class="license-tag">IR Rating</span>
+</div>
+<div class="school-info-grid">
+<div class="info-item">
+<span class="info-item-label">Fleet Size</span>
+<span class="info-item-value">12+ aircraft</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Training Aircraft</span>
+<span class="info-item-value">Cessna 172, DA-40</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">CPL Duration</span>
+<span class="info-item-value">3 – 3.5 Years</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Est. Year</span>
+<span class="info-item-value">1951</span>
+</div>
+</div>
+<p class="school-desc">One of India's oldest flying clubs with over 70 years of training history. Operates from dedicated airstrips in Indore and Bhopal with experienced instructors and a strong alumni network in Indian aviation.</p>
+</div>
+<div class="school-card-footer">
+<div class="school-fee">CPL Fee: <strong>₹40–55 Lakhs</strong></div>
+<div>
+<a class="btn-school" href="contact.html">Enquire Now</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Redbird Aviation -->
+<div class="col-lg-6" data-fee="mid" data-licenses="PPL,CPL,IR" data-state="Telangana" id="card-redbird">
+<div class="school-card">
+<div class="school-card-header">
+<div>
+<div class="school-rank mb-1">Modern Fleet</div>
+<h5 class="school-name">Redbird Aviation Academy</h5>
+</div>
 
-        <!-- Filter Panel -->
-        <div class="filter-panel">
-            <div class="container">
-                <div class="row align-items-end">
-                    <div class="col-6 col-md-3 filter-group mb-2">
-                        <label>Search School</label>
-                        <input type="text" class="form-control" id="searchInput" placeholder="School name or city...">
-                    </div>
-                    <div class="col-6 col-md-2 filter-group mb-2">
-                        <label>License Type</label>
-                        <select class="custom-select" id="licenseFilter">
-                            <option value="">All Licenses</option>
-                            <option value="PPL">PPL</option>
-                            <option value="CPL">CPL</option>
-                            <option value="ATPL">ATPL</option>
-                            <option value="IR">IR Rating</option>
-                            <option value="CFI">CFI</option>
-                        </select>
-                    </div>
-                    <div class="col-6 col-md-2 filter-group mb-2">
-                        <label>State / Region</label>
-                        <select class="custom-select" id="stateFilter">
-                            <option value="">All States</option>
-                            <option value="Uttar Pradesh">Uttar Pradesh</option>
-                            <option value="Maharashtra">Maharashtra</option>
-                            <option value="Madhya Pradesh">Madhya Pradesh</option>
-                            <option value="Karnataka">Karnataka</option>
-                            <option value="Telangana">Telangana</option>
-                            <option value="Gujarat">Gujarat</option>
-                            <option value="Punjab">Punjab</option>
-                            <option value="Tamil Nadu">Tamil Nadu</option>
-                            <option value="Delhi">Delhi</option>
-                            <option value="Rajasthan">Rajasthan</option>
-                        </select>
-                    </div>
-                    <div class="col-6 col-md-2 filter-group mb-2">
-                        <label>Fee Range</label>
-                        <select class="custom-select" id="feeFilter">
-                            <option value="">Any Budget</option>
-                            <option value="low">Under ₹50L</option>
-                            <option value="mid">₹50L – ₹80L</option>
-                            <option value="high">Above ₹80L</option>
-                        </select>
-                    </div>
-                    <div class="col-12 col-md-3 filter-group mb-2 d-flex gap-2">
-                        <button class="filter-btn mr-2" onclick="applyFilters()"><i class="fas fa-search mr-1"></i> Search</button>
-                        <button class="reset-btn" onclick="resetFilters()"><i class="fas fa-redo mr-1"></i> Reset</button>
-                    </div>
-                </div>
-            </div>
-        </div>
+</div>
+<div class="school-card-body">
+<p class="school-location"><i class="fas fa-map-marker-alt"></i> Hyderabad, Telangana</p>
+<div class="school-licenses">
+<span class="license-tag">PPL</span>
+<span class="license-tag">CPL</span>
+<span class="license-tag">IR Rating</span>
+<span class="license-tag">Night Rating</span>
+</div>
+<div class="school-info-grid">
+<div class="info-item">
+<span class="info-item-label">Fleet Size</span>
+<span class="info-item-value">10+ aircraft</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Training Aircraft</span>
+<span class="info-item-value">Cessna 172S, DA-40</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">CPL Duration</span>
+<span class="info-item-value">2.5 – 3 Years</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Simulators</span>
+<span class="info-item-value">Redbird FMX</span>
+</div>
+</div>
+<p class="school-desc">A progressive flight training academy in Hyderabad featuring latest glass-cockpit aircraft and advanced Redbird simulation technology. Known for personalized training programs and flexible scheduling for cadets.</p>
+</div>
+<div class="school-card-footer">
+<div class="school-fee">CPL Fee: <strong>₹55–70 Lakhs</strong></div>
+<div>
+<a class="btn-school" href="contact.html">Enquire Now</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Wings Aviation -->
+<div class="col-lg-6" data-fee="high" data-licenses="PPL,CPL,ATPL,IR" data-state="Maharashtra" id="card-wings">
+<div class="school-card">
+<div class="school-card-header">
+<div>
+<div class="school-rank mb-1">ATPL Training</div>
+<h5 class="school-name">Bombay Flying Club (BFC)</h5>
+</div>
 
-        <!-- Indian Schools Section -->
-        <div class="schools-section">
-            <div class="container">
-                <div class="section-header">
-                    <p>DGCA Approved</p>
-                    <h2>Flight Schools in India</h2>
-                </div>
-                <div class="results-meta" id="resultsMeta">Showing <span id="schoolCount">10</span> flight schools</div>
+</div>
+<div class="school-card-body">
+<p class="school-location"><i class="fas fa-map-marker-alt"></i> Juhu, Mumbai, Maharashtra  |  <i class="fas fa-graduation-cap"></i> Est. 1928</p>
+<div class="school-licenses">
+<span class="license-tag">PPL</span>
+<span class="license-tag">CPL</span>
+<span class="license-tag">ATPL</span>
+<span class="license-tag">IR Rating</span>
+<span class="license-tag">CFI</span>
+</div>
+<div class="school-info-grid">
+<div class="info-item">
+<span class="info-item-label">Fleet Size</span>
+<span class="info-item-value">30+ aircraft</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Training Aircraft</span>
+<span class="info-item-value">Cessna, Beechcraft, PA-34</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Est. Year</span>
+<span class="info-item-value">1928</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Placement Rate</span>
+<span class="info-item-value">~90%</span>
+</div>
+</div>
+<p class="school-desc">Asia's oldest flying club and one of India's most prestigious. Located at historic Juhu aerodrome in Mumbai, BFC has trained generations of Indian pilots including legends of the industry. Full ATPL pathway available.</p>
+</div>
+<div class="school-card-footer">
+<div class="school-fee">CPL Fee: <strong>₹80–95 Lakhs</strong></div>
+<div>
+<a class="btn-school-outline mr-2" href="https://www.bombayingclub.com" target="_blank">Website</a>
+<a class="btn-school" href="contact.html">Enquire Now</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Carver Aviation -->
+<div class="col-lg-6" data-fee="mid" data-licenses="PPL,CPL,IR" data-state="Karnataka" id="card-carver">
+<div class="school-card">
+<div class="school-card-header">
+<div>
+<div class="school-rank mb-1">South India</div>
+<h5 class="school-name">Carver Aviation Pvt. Ltd.</h5>
+</div>
 
-                <div class="row" id="schoolsContainer">
+</div>
+<div class="school-card-body">
+<p class="school-location"><i class="fas fa-map-marker-alt"></i> Bangalore, Karnataka</p>
+<div class="school-licenses">
+<span class="license-tag">PPL</span>
+<span class="license-tag">CPL</span>
+<span class="license-tag">IR Rating</span>
+<span class="license-tag">Multi-Engine</span>
+</div>
+<div class="school-info-grid">
+<div class="info-item">
+<span class="info-item-label">Fleet Size</span>
+<span class="info-item-value">15+ aircraft</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Training Aircraft</span>
+<span class="info-item-value">DA-40 NG, DA-42</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">CPL Duration</span>
+<span class="info-item-value">2.5 Years</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Annual Intake</span>
+<span class="info-item-value">~60 Cadets/Year</span>
+</div>
+</div>
+<p class="school-desc">Bangalore-based modern flight school using Diamond Aircraft exclusively. Offers a structured integrated CPL program with rigorous ground school conducted in collaboration with CAAS Singapore standards.</p>
+</div>
+<div class="school-card-footer">
+<div class="school-fee">CPL Fee: <strong>₹65–80 Lakhs</strong></div>
+<div>
+<a class="btn-school-outline mr-2" href="https://www.carveraviation.com" target="_blank">Website</a>
+<a class="btn-school" href="contact.html">Enquire Now</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Government Aviation Training Institute -->
+<div class="col-lg-6" data-fee="low" data-licenses="PPL,CPL" data-state="Maharashtra" id="card-gati">
+<div class="school-card">
+<div class="school-card-header">
+<div>
+<div class="school-rank mb-1">Govt. Institute</div>
+<h5 class="school-name">Govt. Aviation Training Institute (GATI)</h5>
+</div>
 
-                    <!-- IGRUA -->
-                    <div class="col-lg-6" id="card-igrua" data-state="Uttar Pradesh" data-licenses="PPL,CPL,IR" data-fee="mid">
-                        <div class="school-card">
-                            <div class="school-card-header">
-                                <div>
-                                    <div class="school-rank mb-1">#1 Ranked India</div>
-                                    <h5 class="school-name">Indira Gandhi Rashtriya Uran Akademi (IGRUA)</h5>
-                                </div>
-                                <span class="dgca-badge"><i class="fas fa-check-circle mr-1"></i>DGCA Approved</span>
-                            </div>
-                            <div class="school-card-body">
-                                <p class="school-location"><i class="fas fa-map-marker-alt"></i> Fursatganj, Uttar Pradesh &nbsp;|&nbsp; <i class="fas fa-graduation-cap"></i> Est. 1985</p>
-                                <div class="school-licenses">
-                                    <span class="license-tag">SPL</span>
-                                    <span class="license-tag">PPL</span>
-                                    <span class="license-tag">CPL</span>
-                                    <span class="license-tag">IR Rating</span>
-                                    <span class="license-tag">Multi-Engine</span>
-                                </div>
-                                <div class="school-info-grid">
-                                    <div class="info-item">
-                                        <span class="info-item-label">Fleet Size</span>
-                                        <span class="info-item-value">20+ aircraft</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Training Aircraft</span>
-                                        <span class="info-item-value">Cessna 172, DA-40</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">CPL Duration</span>
-                                        <span class="info-item-value">2.5 – 3 Years</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Placement Rate</span>
-                                        <span class="info-item-value">~85%</span>
-                                    </div>
-                                </div>
-                                <p class="school-desc">India's premier government-run pilot training academy under the Ministry of Civil Aviation. Known for high safety standards, modern simulators and its ties to major Indian airlines including Air India and IndiGo.</p>
-                            </div>
-                            <div class="school-card-footer">
-                                <div class="school-fee">CPL Fee: <strong>₹55–65 Lakhs</strong></div>
-                                <div>
-                                    <a href="https://igrua.gov.in" target="_blank" class="btn-school-outline mr-2">Website</a>
-                                    <a href="contact.html" class="btn-school">Enquire Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+</div>
+<div class="school-card-body">
+<p class="school-location"><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra  |  <i class="fas fa-graduation-cap"></i> Est. 1949</p>
+<div class="school-licenses">
+<span class="license-tag">PPL</span>
+<span class="license-tag">CPL</span>
+<span class="license-tag">Night Rating</span>
+</div>
+<div class="school-info-grid">
+<div class="info-item">
+<span class="info-item-label">Category</span>
+<span class="info-item-value">Government</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Training Aircraft</span>
+<span class="info-item-value">Cessna 152/172</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">CPL Duration</span>
+<span class="info-item-value">3 Years</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Subsidy</span>
+<span class="info-item-value">Govt. subsidized</span>
+</div>
+</div>
+<p class="school-desc">A government-owned flight training institution offering subsidized pilot training. One of the most affordable CPL programs in India with a long history of producing commercial pilots for Indian carriers.</p>
+</div>
+<div class="school-card-footer">
+<div class="school-fee">CPL Fee: <strong>₹30–45 Lakhs</strong></div>
+<div>
+<a class="btn-school" href="contact.html">Enquire Now</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Ahmedabad Aviation Academy -->
+<div class="col-lg-6" data-fee="low" data-licenses="PPL,CPL" data-state="Gujarat" id="card-aaa">
+<div class="school-card">
+<div class="school-card-header">
+<div>
+<div class="school-rank mb-1">Budget Friendly</div>
+<h5 class="school-name">Ahmedabad Aviation &amp; Aeronautics Ltd. (AAA)</h5>
+</div>
 
-                    <!-- Chimes Aviation Academy -->
-                    <div class="col-lg-6" id="card-chimes" data-state="Gujarat" data-licenses="PPL,CPL,IR,Multi-Engine" data-fee="mid">
-                        <div class="school-card">
-                            <div class="school-card-header">
-                                <div>
-                                    <div class="school-rank mb-1">Top Rated</div>
-                                    <h5 class="school-name">Chimes Aviation Academy (CAA)</h5>
-                                </div>
-                                <span class="dgca-badge"><i class="fas fa-check-circle mr-1"></i>DGCA Approved</span>
-                            </div>
-                            <div class="school-card-body">
-                                <p class="school-location"><i class="fas fa-map-marker-alt"></i> Ahmedabad / Vadodara, Gujarat</p>
-                                <div class="school-licenses">
-                                    <span class="license-tag">PPL</span>
-                                    <span class="license-tag">CPL</span>
-                                    <span class="license-tag">IR Rating</span>
-                                    <span class="license-tag">Multi-Engine</span>
-                                    <span class="license-tag">CFI</span>
-                                </div>
-                                <div class="school-info-grid">
-                                    <div class="info-item">
-                                        <span class="info-item-label">Fleet Size</span>
-                                        <span class="info-item-value">25+ aircraft</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Training Aircraft</span>
-                                        <span class="info-item-value">Cessna 152/172, PA-28</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">CPL Duration</span>
-                                        <span class="info-item-value">2 – 3 Years</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Simulators</span>
-                                        <span class="info-item-value">Full-motion (FNPT II)</span>
-                                    </div>
-                                </div>
-                                <p class="school-desc">One of India's most reputed private flight academies with ISO certification and tie-ups with international airlines. Offers integrated CPL programs with ground school, simulator and flight training under one roof.</p>
-                            </div>
-                            <div class="school-card-footer">
-                                <div class="school-fee">CPL Fee: <strong>₹60–75 Lakhs</strong></div>
-                                <div>
-                                    <a href="https://www.chimesaviation.com" target="_blank" class="btn-school-outline mr-2">Website</a>
-                                    <a href="contact.html" class="btn-school">Enquire Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Madhya Pradesh Flying Club -->
-                    <div class="col-lg-6" id="card-mpfc" data-state="Madhya Pradesh" data-licenses="PPL,CPL" data-fee="low">
-                        <div class="school-card">
-                            <div class="school-card-header">
-                                <div>
-                                    <div class="school-rank mb-1">Est. 1951</div>
-                                    <h5 class="school-name">Madhya Pradesh Flying Club (MPFC)</h5>
-                                </div>
-                                <span class="dgca-badge"><i class="fas fa-check-circle mr-1"></i>DGCA Approved</span>
-                            </div>
-                            <div class="school-card-body">
-                                <p class="school-location"><i class="fas fa-map-marker-alt"></i> Indore / Bhopal, Madhya Pradesh</p>
-                                <div class="school-licenses">
-                                    <span class="license-tag">SPL</span>
-                                    <span class="license-tag">PPL</span>
-                                    <span class="license-tag">CPL</span>
-                                    <span class="license-tag">IR Rating</span>
-                                </div>
-                                <div class="school-info-grid">
-                                    <div class="info-item">
-                                        <span class="info-item-label">Fleet Size</span>
-                                        <span class="info-item-value">12+ aircraft</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Training Aircraft</span>
-                                        <span class="info-item-value">Cessna 172, DA-40</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">CPL Duration</span>
-                                        <span class="info-item-value">3 – 3.5 Years</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Est. Year</span>
-                                        <span class="info-item-value">1951</span>
-                                    </div>
-                                </div>
-                                <p class="school-desc">One of India's oldest flying clubs with over 70 years of training history. Operates from dedicated airstrips in Indore and Bhopal with experienced instructors and a strong alumni network in Indian aviation.</p>
-                            </div>
-                            <div class="school-card-footer">
-                                <div class="school-fee">CPL Fee: <strong>₹40–55 Lakhs</strong></div>
-                                <div>
-                                    <a href="contact.html" class="btn-school">Enquire Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Redbird Aviation -->
-                    <div class="col-lg-6" id="card-redbird" data-state="Telangana" data-licenses="PPL,CPL,IR" data-fee="mid">
-                        <div class="school-card">
-                            <div class="school-card-header">
-                                <div>
-                                    <div class="school-rank mb-1">Modern Fleet</div>
-                                    <h5 class="school-name">Redbird Aviation Academy</h5>
-                                </div>
-                                <span class="dgca-badge"><i class="fas fa-check-circle mr-1"></i>DGCA Approved</span>
-                            </div>
-                            <div class="school-card-body">
-                                <p class="school-location"><i class="fas fa-map-marker-alt"></i> Hyderabad, Telangana</p>
-                                <div class="school-licenses">
-                                    <span class="license-tag">PPL</span>
-                                    <span class="license-tag">CPL</span>
-                                    <span class="license-tag">IR Rating</span>
-                                    <span class="license-tag">Night Rating</span>
-                                </div>
-                                <div class="school-info-grid">
-                                    <div class="info-item">
-                                        <span class="info-item-label">Fleet Size</span>
-                                        <span class="info-item-value">10+ aircraft</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Training Aircraft</span>
-                                        <span class="info-item-value">Cessna 172S, DA-40</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">CPL Duration</span>
-                                        <span class="info-item-value">2.5 – 3 Years</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Simulators</span>
-                                        <span class="info-item-value">Redbird FMX</span>
-                                    </div>
-                                </div>
-                                <p class="school-desc">A progressive flight training academy in Hyderabad featuring latest glass-cockpit aircraft and advanced Redbird simulation technology. Known for personalized training programs and flexible scheduling for cadets.</p>
-                            </div>
-                            <div class="school-card-footer">
-                                <div class="school-fee">CPL Fee: <strong>₹55–70 Lakhs</strong></div>
-                                <div>
-                                    <a href="contact.html" class="btn-school">Enquire Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Wings Aviation -->
-                    <div class="col-lg-6" id="card-wings" data-state="Maharashtra" data-licenses="PPL,CPL,ATPL,IR" data-fee="high">
-                        <div class="school-card">
-                            <div class="school-card-header">
-                                <div>
-                                    <div class="school-rank mb-1">ATPL Training</div>
-                                    <h5 class="school-name">Bombay Flying Club (BFC)</h5>
-                                </div>
-                                <span class="dgca-badge"><i class="fas fa-check-circle mr-1"></i>DGCA Approved</span>
-                            </div>
-                            <div class="school-card-body">
-                                <p class="school-location"><i class="fas fa-map-marker-alt"></i> Juhu, Mumbai, Maharashtra &nbsp;|&nbsp; <i class="fas fa-graduation-cap"></i> Est. 1928</p>
-                                <div class="school-licenses">
-                                    <span class="license-tag">PPL</span>
-                                    <span class="license-tag">CPL</span>
-                                    <span class="license-tag">ATPL</span>
-                                    <span class="license-tag">IR Rating</span>
-                                    <span class="license-tag">CFI</span>
-                                </div>
-                                <div class="school-info-grid">
-                                    <div class="info-item">
-                                        <span class="info-item-label">Fleet Size</span>
-                                        <span class="info-item-value">30+ aircraft</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Training Aircraft</span>
-                                        <span class="info-item-value">Cessna, Beechcraft, PA-34</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Est. Year</span>
-                                        <span class="info-item-value">1928</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Placement Rate</span>
-                                        <span class="info-item-value">~90%</span>
-                                    </div>
-                                </div>
-                                <p class="school-desc">Asia's oldest flying club and one of India's most prestigious. Located at historic Juhu aerodrome in Mumbai, BFC has trained generations of Indian pilots including legends of the industry. Full ATPL pathway available.</p>
-                            </div>
-                            <div class="school-card-footer">
-                                <div class="school-fee">CPL Fee: <strong>₹80–95 Lakhs</strong></div>
-                                <div>
-                                    <a href="https://www.bombayingclub.com" target="_blank" class="btn-school-outline mr-2">Website</a>
-                                    <a href="contact.html" class="btn-school">Enquire Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Carver Aviation -->
-                    <div class="col-lg-6" id="card-carver" data-state="Karnataka" data-licenses="PPL,CPL,IR" data-fee="mid">
-                        <div class="school-card">
-                            <div class="school-card-header">
-                                <div>
-                                    <div class="school-rank mb-1">South India</div>
-                                    <h5 class="school-name">Carver Aviation Pvt. Ltd.</h5>
-                                </div>
-                                <span class="dgca-badge"><i class="fas fa-check-circle mr-1"></i>DGCA Approved</span>
-                            </div>
-                            <div class="school-card-body">
-                                <p class="school-location"><i class="fas fa-map-marker-alt"></i> Bangalore, Karnataka</p>
-                                <div class="school-licenses">
-                                    <span class="license-tag">PPL</span>
-                                    <span class="license-tag">CPL</span>
-                                    <span class="license-tag">IR Rating</span>
-                                    <span class="license-tag">Multi-Engine</span>
-                                </div>
-                                <div class="school-info-grid">
-                                    <div class="info-item">
-                                        <span class="info-item-label">Fleet Size</span>
-                                        <span class="info-item-value">15+ aircraft</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Training Aircraft</span>
-                                        <span class="info-item-value">DA-40 NG, DA-42</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">CPL Duration</span>
-                                        <span class="info-item-value">2.5 Years</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Annual Intake</span>
-                                        <span class="info-item-value">~60 Cadets/Year</span>
-                                    </div>
-                                </div>
-                                <p class="school-desc">Bangalore-based modern flight school using Diamond Aircraft exclusively. Offers a structured integrated CPL program with rigorous ground school conducted in collaboration with CAAS Singapore standards.</p>
-                            </div>
-                            <div class="school-card-footer">
-                                <div class="school-fee">CPL Fee: <strong>₹65–80 Lakhs</strong></div>
-                                <div>
-                                    <a href="https://www.carveraviation.com" target="_blank" class="btn-school-outline mr-2">Website</a>
-                                    <a href="contact.html" class="btn-school">Enquire Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Government Aviation Training Institute -->
-                    <div class="col-lg-6" id="card-gati" data-state="Maharashtra" data-licenses="PPL,CPL" data-fee="low">
-                        <div class="school-card">
-                            <div class="school-card-header">
-                                <div>
-                                    <div class="school-rank mb-1">Govt. Institute</div>
-                                    <h5 class="school-name">Govt. Aviation Training Institute (GATI)</h5>
-                                </div>
-                                <span class="dgca-badge"><i class="fas fa-check-circle mr-1"></i>DGCA Approved</span>
-                            </div>
-                            <div class="school-card-body">
-                                <p class="school-location"><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra &nbsp;|&nbsp; <i class="fas fa-graduation-cap"></i> Est. 1949</p>
-                                <div class="school-licenses">
-                                    <span class="license-tag">PPL</span>
-                                    <span class="license-tag">CPL</span>
-                                    <span class="license-tag">Night Rating</span>
-                                </div>
-                                <div class="school-info-grid">
-                                    <div class="info-item">
-                                        <span class="info-item-label">Category</span>
-                                        <span class="info-item-value">Government</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Training Aircraft</span>
-                                        <span class="info-item-value">Cessna 152/172</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">CPL Duration</span>
-                                        <span class="info-item-value">3 Years</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Subsidy</span>
-                                        <span class="info-item-value">Govt. subsidized</span>
-                                    </div>
-                                </div>
-                                <p class="school-desc">A government-owned flight training institution offering subsidized pilot training. One of the most affordable CPL programs in India with a long history of producing commercial pilots for Indian carriers.</p>
-                            </div>
-                            <div class="school-card-footer">
-                                <div class="school-fee">CPL Fee: <strong>₹30–45 Lakhs</strong></div>
-                                <div>
-                                    <a href="contact.html" class="btn-school">Enquire Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Ahmedabad Aviation Academy -->
-                    <div class="col-lg-6" id="card-aaa" data-state="Gujarat" data-licenses="PPL,CPL" data-fee="low">
-                        <div class="school-card">
-                            <div class="school-card-header">
-                                <div>
-                                    <div class="school-rank mb-1">Budget Friendly</div>
-                                    <h5 class="school-name">Ahmedabad Aviation & Aeronautics Ltd. (AAA)</h5>
-                                </div>
-                                <span class="dgca-badge"><i class="fas fa-check-circle mr-1"></i>DGCA Approved</span>
-                            </div>
-                            <div class="school-card-body">
-                                <p class="school-location"><i class="fas fa-map-marker-alt"></i> Ahmedabad, Gujarat</p>
-                                <div class="school-licenses">
-                                    <span class="license-tag">SPL</span>
-                                    <span class="license-tag">PPL</span>
-                                    <span class="license-tag">CPL</span>
-                                </div>
-                                <div class="school-info-grid">
-                                    <div class="info-item">
-                                        <span class="info-item-label">Fleet Size</span>
-                                        <span class="info-item-value">8+ aircraft</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Training Aircraft</span>
-                                        <span class="info-item-value">Cessna 172</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">CPL Duration</span>
-                                        <span class="info-item-value">3 – 3.5 Years</span>
-                                    </div>
-                                    <div class="info-item">
-                                        <span class="info-item-label">Annual Intake</span>
-                                        <span class="info-item-value">~40 Cadets/Year</span>
-                                    </div>
-                                </div>
-                                <p class="school-desc">An affordable and reputable flight training school in Gujarat. Offers straightforward CPL programmes ideal for students seeking quality training without premium pricing. Strong focus on individual cadet attention.</p>
-                            </div>
-                            <div class="school-card-footer">
-                                <div class="school-fee">CPL Fee: <strong>₹35–50 Lakhs</strong></div>
-                                <div>
-                                    <a href="contact.html" class="btn-school">Enquire Now</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                </div><!-- /row -->
-                <div id="noResults" style="display:none; text-align:center; padding:40px 0; color:#888;">
-                    <i class="fas fa-search fa-2x mb-3 d-block" style="color:#ddd;"></i>
+</div>
+<div class="school-card-body">
+<p class="school-location"><i class="fas fa-map-marker-alt"></i> Ahmedabad, Gujarat</p>
+<div class="school-licenses">
+<span class="license-tag">SPL</span>
+<span class="license-tag">PPL</span>
+<span class="license-tag">CPL</span>
+</div>
+<div class="school-info-grid">
+<div class="info-item">
+<span class="info-item-label">Fleet Size</span>
+<span class="info-item-value">8+ aircraft</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Training Aircraft</span>
+<span class="info-item-value">Cessna 172</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">CPL Duration</span>
+<span class="info-item-value">3 – 3.5 Years</span>
+</div>
+<div class="info-item">
+<span class="info-item-label">Annual Intake</span>
+<span class="info-item-value">~40 Cadets/Year</span>
+</div>
+</div>
+<p class="school-desc">An affordable and reputable flight training school in Gujarat. Offers straightforward CPL programmes ideal for students seeking quality training without premium pricing. Strong focus on individual cadet attention.</p>
+</div>
+<div class="school-card-footer">
+<div class="school-fee">CPL Fee: <strong>₹35–50 Lakhs</strong></div>
+<div>
+<a class="btn-school" href="contact.html">Enquire Now</a>
+</div>
+</div>
+</div>
+</div>
+</div><!-- /row -->
+<div id="noResults" style="display:none; text-align:center; padding:40px 0; color:#888;">
+<i class="fas fa-search fa-2x mb-3 d-block" style="color:#ddd;"></i>
                     No schools found for your criteria. Try adjusting the filters.
                 </div>
-            </div>
-        </div><!-- /schools-section -->
-
-        <!-- License Types Info -->
-        <div class="license-info-section">
-            <div class="container">
-                <div class="section-header text-center">
-                    <p>Know Your Goals</p>
-                    <h2>Pilot License Pathways</h2>
-                </div>
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="license-card">
-                            <h4>SPL</h4>
-                            <div class="lc-full">Student Pilot License</div>
-                            <ul>
-                                <li>Minimum age: 16 years</li>
-                                <li>Class 2 Medical required</li>
-                                <li>Solo flight authorization</li>
-                                <li>~₹2–5 Lakhs cost</li>
-                                <li>First step to aviation</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="license-card">
-                            <h4>PPL</h4>
-                            <div class="lc-full">Private Pilot License</div>
-                            <ul>
-                                <li>Minimum age: 17 years</li>
-                                <li>40+ flight hours required</li>
-                                <li>Class 2 Medical required</li>
-                                <li>Fly for leisure / personal use</li>
-                                <li>~₹8–15 Lakhs cost</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="license-card">
-                            <h4>CPL</h4>
-                            <div class="lc-full">Commercial Pilot License</div>
-                            <ul>
-                                <li>Minimum age: 18 years</li>
-                                <li>200+ flight hours required</li>
-                                <li>Class 1 Medical required</li>
-                                <li>Fly commercially for an airline</li>
-                                <li>~₹40–90 Lakhs total cost</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Global Schools Table -->
-        <div class="global-section">
-            <div class="container">
-                <div class="section-header text-center">
-                    <p>Worldwide</p>
-                    <h2>Top Global Flight Schools</h2>
-                </div>
-                <div class="global-table">
-                    <table class="table table-bordered table-hover mb-0">
-                        <thead>
-                            <tr>
-                                <th>#</th>
-                                <th>School</th>
-                                <th>Country</th>
-                                <th>Licenses Offered</th>
-                                <th>Approx. CPL Fee</th>
-                                <th>Status</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1</td>
-                                <td><strong>ATP Flight School</strong></td>
-                                <td><span class="country-flag">🇺🇸</span>USA</td>
-                                <td>PPL, CPL, ATPL, CFI, IR</td>
-                                <td>USD 69,995 (~₹58L)</td>
-                                <td><span class="status-intl">FAA Certified</span></td>
-                            </tr>
-                            <tr>
-                                <td>2</td>
-                                <td><strong>CAE Oxford Aviation Academy</strong></td>
-                                <td><span class="country-flag">🇬🇧</span>UK / Global</td>
-                                <td>PPL, CPL, ATPL (Integrated)</td>
-                                <td>USD 100,000+ (~₹84L)</td>
-                                <td><span class="status-intl">EASA / FAA</span></td>
-                            </tr>
-                            <tr>
-                                <td>3</td>
-                                <td><strong>Emirates Aviation University</strong></td>
-                                <td><span class="country-flag">🇦🇪</span>UAE</td>
-                                <td>PPL, CPL, ATPL, MCC</td>
-                                <td>AED 320,000 (~₹72L)</td>
-                                <td><span class="status-intl">GCAA Approved</span></td>
-                            </tr>
-                            <tr>
-                                <td>4</td>
-                                <td><strong>L3Harris Airline Academy</strong></td>
-                                <td><span class="country-flag">🇺🇸</span>USA / UK</td>
-                                <td>CPL, ATPL, MCC, Type Rating</td>
-                                <td>USD 90,000 (~₹75L)</td>
-                                <td><span class="status-intl">FAA / EASA</span></td>
-                            </tr>
-                            <tr>
-                                <td>5</td>
-                                <td><strong>ENAC – École Nationale de l'Aviation Civile</strong></td>
-                                <td><span class="country-flag">🇫🇷</span>France</td>
-                                <td>CPL, ATPL, Air Traffic Control</td>
-                                <td>EUR 40,000 (~₹36L)</td>
-                                <td><span class="status-intl">EASA Approved</span></td>
-                            </tr>
-                            <tr>
-                                <td>6</td>
-                                <td><strong>Flight Training Adelaide (FTA)</strong></td>
-                                <td><span class="country-flag">🇦🇺</span>Australia</td>
-                                <td>PPL, CPL, IR, ATPL</td>
-                                <td>AUD 85,000 (~₹47L)</td>
-                                <td><span class="status-intl">CASA Approved</span></td>
-                            </tr>
-                            <tr>
-                                <td>7</td>
-                                <td><strong>Singapore Flying College (SFC)</strong></td>
-                                <td><span class="country-flag">🇸🇬</span>Singapore</td>
-                                <td>PPL, CPL, ATPL (SIA Cadet)</td>
-                                <td>SGD 130,000 (~₹81L)</td>
-                                <td><span class="status-intl">CAAS Approved</span></td>
-                            </tr>
-                            <tr>
-                                <td>8</td>
-                                <td><strong>Air Asia Aviation Academy</strong></td>
-                                <td><span class="country-flag">🇲🇾</span>Malaysia</td>
-                                <td>CPL, ATPL, MCC</td>
-                                <td>MYR 400,000 (~₹73L)</td>
-                                <td><span class="status-intl">CAAM Approved</span></td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <p class="text-muted mt-3" style="font-size:13px;"><i class="fas fa-info-circle mr-1" style="color:#fbaf32;"></i> Fees are approximate and may vary based on course structure, hostel, visa, and living costs. Always verify with the school directly.</p>
-            </div>
-        </div>
-
-        <!-- Footer -->
-        <div class="footer">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-7">
-                        <div class="row">
-                            <div class="col-md-6">
-                                <div class="footer-contact">
-                                    <h2>Aviation Support Hub</h2>
-                                    <p><i class="fa fa-headset"></i>24/7 Digital Assistance</p>
-                                    <p><i class="fa fa-envelope"></i>support@aviationinformatics.com</p>
-                                    <p><i class="fa fa-globe"></i>Serving the Global Aviation Community</p>
-                                    <div class="footer-social">
-                                        <a href=""><i class="fab fa-twitter"></i></a>
-                                        <a href=""><i class="fab fa-facebook-f"></i></a>
-                                        <a href=""><i class="fab fa-youtube"></i></a>
-                                        <a href=""><i class="fab fa-instagram"></i></a>
-                                        <a href=""><i class="fab fa-linkedin-in"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="footer-link">
-                                    <h2>Quick Links</h2>
-                                    <a href="">Terms of use</a>
-                                    <a href="">Privacy policy</a>
-                                    <a href="">Cookies</a>
-                                    <a href="">Help</a>
-                                    <a href="">FQAs</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-5">
-                        <div class="footer-newsletter">
-                            <h2>Newsletter</h2>
-                            <p>Subscribe to our newsletter for flight school updates, seat availability alerts, and scholarship opportunities.</p>
-                            <div class="form">
-                                <input class="form-control" placeholder="Email goes here">
-                                <button class="btn custom-btn">Submit</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="copyright">
-                <div class="container">
-                    <p>Copyright &copy; <a href="#">Aviation Informatics</a>, All Right Reserved.</p>
-                    <p>Designed By <a href="">TedPan designers</a></p>
-                </div>
-            </div>
-        </div>
-
-        <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
-
-        <!-- JavaScript Libraries -->
-        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-        <script src="lib/easing/easing.min.js"></script>
-        <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-        <script src="js/main.js"></script>
-        <script>
-            // ===== ANIMATED COUNTERS =====
-            function animateCounter(id, target, suffix, duration) {
-                const el = document.getElementById(id);
-                const step = target / (duration / 16);
-                let current = 0;
-                const timer = setInterval(() => {
-                    current += step;
-                    if (current >= target) { current = target; clearInterval(timer); }
-                    el.textContent = Math.floor(current).toLocaleString() + (suffix || '');
-                }, 16);
-            }
-            window.addEventListener('load', () => {
-                animateCounter('statSchools', 35, '+', 1500);
-                animateCounter('statPilots', 8200, '+', 2000);
-                animateCounter('statHours', 200, '', 1200);
-                animateCounter('statAvgFee', 65, 'L', 1500);
-            });
-
+</div>
+</div><!-- /schools-section -->
+<!-- License Types Info -->
+<div class="license-info-section">
+<div class="container">
+<div class="section-header text-center">
+<p>Know Your Goals</p>
+<h2>Pilot License Pathways</h2>
+</div>
+<div class="row">
+<div class="col-md-4">
+<div class="license-card">
+<h4>SPL</h4>
+<div class="lc-full">Student Pilot License</div>
+<ul>
+<li>Minimum age: 16 years</li>
+<li>Class 2 Medical required</li>
+<li>Solo flight authorization</li>
+<li>~₹2–5 Lakhs cost</li>
+<li>First step to aviation</li>
+</ul>
+</div>
+</div>
+<div class="col-md-4">
+<div class="license-card">
+<h4>PPL</h4>
+<div class="lc-full">Private Pilot License</div>
+<ul>
+<li>Minimum age: 17 years</li>
+<li>40+ flight hours required</li>
+<li>Class 2 Medical required</li>
+<li>Fly for leisure / personal use</li>
+<li>~₹8–15 Lakhs cost</li>
+</ul>
+</div>
+</div>
+<div class="col-md-4">
+<div class="license-card">
+<h4>CPL</h4>
+<div class="lc-full">Commercial Pilot License</div>
+<ul>
+<li>Minimum age: 18 years</li>
+<li>200+ flight hours required</li>
+<li>Class 1 Medical required</li>
+<li>Fly commercially for an airline</li>
+<li>~₹40–90 Lakhs total cost</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Global Schools Table -->
+<div class="global-section">
+<div class="container">
+<div class="section-header text-center">
+<p>Worldwide</p>
+<h2>Top Global Flight Schools</h2>
+</div>
+<div class="global-table">
+<table class="table table-bordered table-hover mb-0">
+<thead>
+<tr>
+<th>#</th>
+<th>School</th>
+<th>Country</th>
+<th>Licenses Offered</th>
+<th>Approx. CPL Fee</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>ATP Flight School</strong></td>
+<td><span class="country-flag">🇺🇸</span>USA</td>
+<td>PPL, CPL, ATPL, CFI, IR</td>
+<td>USD 69,995 (~₹58L)</td>
+<td><span class="status-intl">FAA Certified</span></td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>CAE Oxford Aviation Academy</strong></td>
+<td><span class="country-flag">🇬🇧</span>UK / Global</td>
+<td>PPL, CPL, ATPL (Integrated)</td>
+<td>USD 100,000+ (~₹84L)</td>
+<td><span class="status-intl">EASA / FAA</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Emirates Aviation University</strong></td>
+<td><span class="country-flag">🇦🇪</span>UAE</td>
+<td>PPL, CPL, ATPL, MCC</td>
+<td>AED 320,000 (~₹72L)</td>
+<td><span class="status-intl">GCAA Approved</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>L3Harris Airline Academy</strong></td>
+<td><span class="country-flag">🇺🇸</span>USA / UK</td>
+<td>CPL, ATPL, MCC, Type Rating</td>
+<td>USD 90,000 (~₹75L)</td>
+<td><span class="status-intl">FAA / EASA</span></td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>ENAC – École Nationale de l'Aviation Civile</strong></td>
+<td><span class="country-flag">🇫🇷</span>France</td>
+<td>CPL, ATPL, Air Traffic Control</td>
+<td>EUR 40,000 (~₹36L)</td>
+<td><span class="status-intl">EASA Approved</span></td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Flight Training Adelaide (FTA)</strong></td>
+<td><span class="country-flag">🇦🇺</span>Australia</td>
+<td>PPL, CPL, IR, ATPL</td>
+<td>AUD 85,000 (~₹47L)</td>
+<td><span class="status-intl">CASA Approved</span></td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Singapore Flying College (SFC)</strong></td>
+<td><span class="country-flag">🇸🇬</span>Singapore</td>
+<td>PPL, CPL, ATPL (SIA Cadet)</td>
+<td>SGD 130,000 (~₹81L)</td>
+<td><span class="status-intl">CAAS Approved</span></td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Air Asia Aviation Academy</strong></td>
+<td><span class="country-flag">🇲🇾</span>Malaysia</td>
+<td>CPL, ATPL, MCC</td>
+<td>MYR 400,000 (~₹73L)</td>
+<td><span class="status-intl">CAAM Approved</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="text-muted mt-3" style="font-size:13px;"><i class="fas fa-info-circle mr-1" style="color:#fbaf32;"></i> Fees are approximate and may vary based on course structure, hostel, visa, and living costs. Always verify with the school directly.</p>
+</div>
+</div>
+<!-- Footer -->
+<div class="footer"><nav><a href="index.html">Aviation Informatics</a><a href="about.html">About</a><a href="team.html">Team</a><a href="contact.html">Contact</a><a href="https://www.dgca.gov.in/">DGCA India</a></nav></div>
+<a class="back-to-top" href="#"><i class="fa fa-chevron-up"></i></a>
+<!-- JavaScript Libraries -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+<script src="lib/easing/easing.min.js"></script>
+<script src="lib/owlcarousel/owl.carousel.min.js"></script>
+<script src="js/main.js"></script>
+<script>
             // ===== FILTER LOGIC =====
             const allCards = Array.from(document.querySelectorAll('#schoolsContainer > div'));
 
@@ -1162,5 +1030,5 @@
             document.getElementById('stateFilter').addEventListener('change', applyFilters);
             document.getElementById('feeFilter').addEventListener('change', applyFilters);
         </script>
-    </body>
+</body>
 </html>

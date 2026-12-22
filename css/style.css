@@ -370,7 +370,7 @@ a:focus {
     margin-bottom: 45px;
     padding: 150px 0 90px 0;
     text-align: center;
-    background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url(../img/page-header.jpg);
+    background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url(../img/plane_taking_off_night_88980_1366x768.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -2218,3 +2218,9 @@ input.form-control:focus, textarea.form-control:focus, .form-control:focus {
     color: #64748b;
     line-height: 1.6;
 }
+
+.navbar.bg-light { background: #061522 !important; }
+.navbar .navbar-brand, .navbar .navbar-brand span { color:#ffb758 !important; font-size:clamp(17px, 4.8vw, 25px) }
+.navbar .navbar-nav .nav-link { color:white !important }
+.navbar .navbar-nav .nav-link:hover,.navbar .navbar-nav .nav-link.active {color:#ffb758 !important}
+.navbar-toggler {background:#fff}

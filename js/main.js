@@ -74,10 +74,10 @@
     
     
     // Date and time picker
-    $('#date').datetimepicker({
+    if ($.fn.datetimepicker) $('#date').datetimepicker({
         format: 'L'
     });
-    $('#time').datetimepicker({
+    if ($.fn.datetimepicker) $('#time').datetimepicker({
         format: 'LT'
     });
 
