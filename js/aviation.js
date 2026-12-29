@@ -22,20 +22,6 @@ document.querySelectorAll('.slider button').forEach((button, index) => {
     find('#slide').textContent = '0' + (current + 1) + ' / 03';
   };
 });
-const examples = [
-  ['', 'Clear · No objects in the simulated runway area.'],
-  ['Aircraft', 'Occupied · An authorised aircraft is on the runway. Occupancy alone does not imply an incursion.'],
-  ['Vehicle', 'Incursion · A vehicle has entered the protected area without authorisation.']
-];
-const scenarios = document.querySelectorAll('#scenarios button');
-scenarios.forEach((button, index) => {
-  button.onclick = () => {
-    scenarios.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    find('#object').textContent = examples[index][0];
-    find('#state').textContent = examples[index][1];
-    find('#state').classList.toggle('alert', index !== 0);
-  };
-});
 const search = find('#search');
 if (search) search.oninput = () => {
   let count = 0;
@@ -43,6 +29,7 @@ if (search) search.oninput = () => {
     item.hidden = !item.textContent.toLowerCase().includes(search.value.trim().toLowerCase());
     if (!item.hidden) count++;
   });
+  document.querySelectorAll(".region").forEach(region => { region.hidden = !region.querySelector("li:not([hidden])"); });
   find('#count').textContent = count ? 'Results found: ' + count : 'No matches. Try a shorter name.';
 };
 const form = find('#contact');
@@ -52,3 +39,12 @@ if (form) form.onsubmit = event => {
   const body = data.get('question') + '\n\n' + data.get('sender');
   location.href = 'mailto:aviationinformatics@gmail.com?subject=' + encodeURIComponent(data.get('topic')) + '&body=' + encodeURIComponent(body);
 };
+const filters = document.querySelectorAll('.filters button');
+filters.forEach((button, i) => {
+  button.onclick = () => {
+    filters.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    document.querySelectorAll('[data-maker]').forEach(card => {
+      card.hidden = i !== 0 && card.dataset.maker !== button.textContent;
+    });
+  };
+});
