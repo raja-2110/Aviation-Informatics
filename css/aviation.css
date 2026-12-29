@@ -1,0 +1,116 @@
+*{box-sizing:border-box}
+:root{--ink:#102336;--leaf:#507c1e;--gold:#ffa621}
+body{margin:0;font:16px/1.6 Arial,sans-serif;color:var(--ink);background:#fafbf8}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:none}
+.wrap{width:min(88%,1280px);margin:auto}
+.skip{position:absolute;top:-90px;z-index:10;background:white;padding:10px}
+.skip:focus{top:0}
+header{background:white;position:relative;z-index:3}
+.bar,.logo,nav,.actions,.btn,.slider,.links,.end,.strip,li{display:flex;align-items:center}
+.bar{height:84px;justify-content:space-between;gap:20px}
+.logo{font-size:clamp(18px,1.65vw,26px);line-height:1;font-weight:800;letter-spacing:-1px;gap:8px;white-space:nowrap;color:#cb6500}
+.logo b{color:var(--leaf)}
+nav{gap:clamp(14px,2vw,36px);font-weight:600;font-size:15px}
+nav a{padding:11px 0;position:relative}
+nav a:hover,.active,footer a:hover{color:var(--leaf)}
+.active:after{content:'';position:absolute;height:3px;bottom:2px;left:0;right:0;background:var(--gold)}
+.btn{display:inline-flex;background:var(--gold);border:1px solid transparent;color:#101d29;padding:14px 23px;border-radius:9px;justify-content:center;gap:9px;font-size:16px;font-weight:bold;line-height:1.45;transition:.2s}
+.btn:hover{background:#ffbc54;transform:translateY(-2px)}
+.aura{background:#eef6df;color:#365e09;padding:11px 18px;white-space:nowrap;border-radius:30px;border-color:#cedeaf}
+.aura:hover{background:#dcecbd}
+#menu{display:none}
+.hero,.intro,.demo,.feature{background:#081a29;color:white;position:relative}
+#photo,.hero:after{position:absolute;inset:0}
+#photo{left:27%;background:center 42%/cover url('../img/plane_sky_flying_83781_1366x768.jpg')}
+.hero:after{content:'';background:linear-gradient(90deg,#081a29 26%,rgba(8,26,41,.91) 33%,rgba(8,26,41,.32) 53%,transparent 72%),linear-gradient(0deg,#0513208c,transparent 43%)}
+.lead{position:relative;z-index:1;padding:clamp(65px,6.4vw,110px) 0}
+small{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:2.2px;font-weight:700;text-transform:uppercase;color:var(--leaf)}
+small:before{content:'';width:34px;height:3px;background:var(--gold)}
+.lead small,.intro small,.demo small,.feature small{color:#c1e596}
+h1,h2,h3{letter-spacing:-.045em;line-height:1.09;margin:0}
+h1{font-size:clamp(46px,5vw,84px);margin:22px 0}
+.lead h1{font-size:clamp(68px,6.75vw,115px);line-height:.98;letter-spacing:-.06em;margin:28px 0 22px}
+em{font-family:Georgia,serif;color:var(--gold);font-weight:400;font-size:1.1em}
+p{color:#516172;max-width:760px;margin:14px 0 24px}
+.lead p,.intro p,.demo p,.feature p{color:#e0e9ee;font-size:18px}
+.lead p{max-width:min(445px,40vw);margin-bottom:32px}
+.actions,.links,.end{gap:14px;flex-wrap:wrap}
+.outline,.demo button{background:#0c243483;border:1px solid #ffffff80;color:white}
+.outline:hover,.slider button:hover{background:#ffffff20}
+.slider{position:absolute;right:0;bottom:36px;gap:10px}
+.slider span{letter-spacing:2px;font:bold 14px monospace;margin-right:10px}
+.slider button{width:46px;height:46px;border-radius:50%;border:1px solid #fff9;font-size:23px;background:#09192566}
+section.wrap{padding:62px 0 80px}
+h2{font-size:clamp(30px,3.1vw,52px);margin:48px 0 25px}
+small+h2,h2:first-child{margin-top:12px}
+h3{font-size:23px;margin:14px 0;letter-spacing:-.03em}
+.tiles,.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:28px 0}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tile,article,form{display:block;padding:26px;border:1px solid #dce3dd;border-radius:16px;background:white;overflow:hidden}
+.tile{transition:.2s}
+.tile:hover{transform:translateY(-4px);border-color:var(--leaf)}
+.tile svg{color:var(--leaf)}
+.tile:nth-child(even) svg{color:#cc6a00}
+.tile span{float:right;font-size:22px}
+.tile p,article p{margin:8px 0}
+.feature,.demo{border-radius:20px;padding:clamp(24px,4vw,68px)}
+.feature{background:linear-gradient(90deg,#081a29 5%,#081a29ee 33%,#081a2911),url('../img/plane_taking_off_night_88980_1366x768.jpg') center/cover;margin:60px 0}
+.feature p{max-width:465px}
+.intro{padding:60px 0;background:linear-gradient(90deg,#081a29 15%,#081a29ca, #081a2966),url('../img/plane_taking_off_night_88980_1366x768.jpg') center 52%/cover}
+.intro p{margin:0}
+.external{color:#456f18;font-weight:700;display:inline-block;text-decoration:underline;text-underline-offset:4px;margin:10px 0;overflow-wrap:anywhere}
+.external:hover{color:#ae5500}
+article img{width:calc(100% + 52px);margin:-26px -26px 8px;aspect-ratio:1.8;object-fit:cover}
+.people img{aspect-ratio:4/5;object-position:top}
+.list{padding:0}
+li{justify-content:space-between;flex-wrap:wrap;padding:17px 0;border-bottom:1px solid #ccd6d9;font-weight:bold}
+[hidden]{display:none}
+form,label{max-width:650px}
+label{display:block;margin:18px 0;font-weight:bold}
+input,select,textarea{width:100%;border:1px solid #9aa9ad;padding:12px;border-radius:8px;background:white;display:block;margin-top:6px;font-weight:400}
+.demo button{border-radius:8px;padding:10px 14px}
+.demo [aria-pressed=true]{background:var(--gold);color:var(--ink)}
+.strip{background:#32485b;position:relative;border-block:3px solid white;justify-content:space-between;padding:20px 12px;margin:35px 0;font:700 22px monospace}
+.strip:before{content:'';position:absolute;left:17%;right:17%;border-top:3px dashed white}
+#object:not(:empty){position:relative;background:#122332;padding:0 10px;font-size:16px}
+#state{color:#c1e596;font-weight:bold}
+#state.alert{color:#ffbb58}
+footer{background:white;border-top:1px solid #dde4df;padding:38px 0 25px}
+.links{gap:24px;font-weight:bold}
+.links .logo{margin-right:auto}
+.end{margin-top:30px;padding-top:20px;border-top:1px solid #dde4df;justify-content:space-between;font-size:14px;color:#53616a}
+@media(max-width:1120px){
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:10px 6% 24px;box-shadow:0 12px 16px #0002}
+nav.open{display:grid;gap:0}
+#menu{display:block;font-size:24px;padding:5px}
+.aura{margin-left:auto}
+.tiles,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.slider{bottom:16px}
+}
+@media(max-width:760px){
+.bar{height:70px;gap:8px}
+.logo span{white-space:normal;line-height:1.04}
+.logo b{display:block}
+.logo svg{width:34px}
+.aura{font-size:14px;padding:9px 12px;gap:5px}
+.lead{padding:38px 0 30px}
+#photo{inset:0 0 auto;height:290px;background-position:center}
+.hero:after{background:linear-gradient(0deg,#081a29 calc(100% - 290px),transparent calc(100% - 130px))}
+.lead h1{font-size:clamp(52px,11.5vw,70px);margin:17px 0}
+.lead p{max-width:460px;font-size:16px;margin-bottom:20px}
+.lead small{margin-top:178px;font-size:10px}
+.slider{top:18px;bottom:auto}
+.slider button{width:39px;height:39px}
+.slider span{text-shadow:0 1px 5px black}
+.actions .btn{font-size:14px;padding:12px}
+.actions{gap:8px}
+section.wrap,.intro{padding:36px 0}
+.grid,.tiles{grid-template-columns:1fr;gap:14px}
+.links .logo{width:100%}
+.links{gap:12px 20px}
+.feature{margin:32px 0;background-position:65% center;background-color:#081a29a6;background-blend-mode:multiply}
+small{letter-spacing:1.3px}
+}
+.tile span{transform:rotate(-45deg)}.slider span{background:#091925a6;padding:4px 8px;border-radius:4px}.logo{color:#b45700}
